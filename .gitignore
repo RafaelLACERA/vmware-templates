@@ -1,0 +1,16 @@
+# --- ISOs et Binaires ---
+*.iso
+*.img
+*.box
+*.ova
+*.ovf
+
+# --- Dossiers de travail Packer ---
+output-*/
+.vagrant/
+
+# --- IDE et Système ---
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
