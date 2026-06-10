@@ -1,16 +1,42 @@
-# --- ISOs et Binaires ---
+# ==============================================================================
+# .gitignore - Configuration globale pour les templates Packer / VMware
+# ==============================================================================
+
+# --- ISOs, Images Systèmes et Binaires ---
 *.iso
 *.img
+*.qcow2
+*.vhd
+*.vhdx
+
+# --- Formats d'export de Machines Virtuelles (VMware / OVF / Vagrant) ---
 *.box
 *.ova
 *.ovf
+*.vmdk
+*.vmx
+*.vmxf
+*.vmsd
+*.nvram
 
-# --- Dossiers de travail Packer ---
+# --- Dossiers de travail et artefacts temporaires Packer ---
 output-*/
+packer_cache/
+.packer/
+plugins/
+
+# --- Environnements virtuels locaux ---
 .vagrant/
 
-# --- IDE et Système ---
+# --- Sécurité : Variables d'environnement et Secrets ---
+# Bloque les fichiers de mots de passe Packer dans n'importe quel sous-dossier
+**/*.pkrvars.hcl
+*.pkrvars.hcl
+secret.*
+
+# --- Configuration IDE & Système ---
 .vscode/
+.idea/
 .DS_Store
 Thumbs.db
 *.log
