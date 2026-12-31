@@ -15,10 +15,9 @@ packer {
 # CONFIGURATION DE L'ISO SOURCE
 # ---------------------------------------------------------------------------
 variable "iso_path" {
-  type    = string
-  default = "/home/rafael/deployment/OSimages/Microsoft/Windows/Windows Client/Win11_25H2_French_x64_v2.iso"
+  type        = string
+  description = "Chemin local vers l'ISO Windows 11"
 }
-
 # Déclaration de la variable du mot de passe
 variable "winrm_password" {
   type        = string
